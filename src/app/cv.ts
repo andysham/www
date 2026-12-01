@@ -29,7 +29,7 @@ export const EXPERIENCE: Role[] = [
   {
     org: "Isomorphic Labs",
     title: "Research Engineer, Applied ML",
-    period: "Feb 2025 — present",
+    period: "Feb 2025 — Dec 2026",
     location: "London, UK",
     stack: ["Python", "SQL", "JAX"],
     bullets: [
